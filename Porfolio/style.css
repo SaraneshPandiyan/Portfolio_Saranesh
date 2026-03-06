@@ -1,0 +1,225 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+header h2 {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #ffd369;
+}
+
+/* Profile Image */
+.photo img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  margin-top: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ffd369;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: white;
+}
+
+/* Sections */
+.left-box, .right-box {
+  width: 45%;
+  padding: 20px;
+  margin: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.left-box {
+  float: left;
+}
+
+.right-box {
+  float: right;
+}
+
+.left-box h2,
+.right-box h2 {
+  margin-bottom: 15px;
+  color: #ffd369;
+}
+
+.left-box p,
+.right-box p {
+  line-height: 1.6;
+}
+
+/* Projects */
+.box-project {
+  clear: both;
+  padding: 40px;
+}
+
+.pro {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.pro h1 {
+  margin-bottom: 20px;
+  color: #ffd369;
+}
+
+.pro h2 {
+  margin-top: 20px;
+  color: #ffffff;
+}
+
+.pro p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* Achievements */
+.achivements h1 {
+  margin-top: 40px;
+  color: #ffd369;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.container div {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.container div:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.2);
+}
+
+/* Contact Section */
+.contact-section {
+  margin-top: 50px;
+  padding: 40px;
+  text-align: center;
+}
+
+.contact-section h1 {
+  margin-bottom: 20px;
+  color: #ffd369;
+}
+
+.contact-section table {
+  margin: auto;
+}
+
+.contact-section input,
+.contact-section textarea {
+  width: 250px;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.send-btn {
+  margin-top: 10px;
+  background: #ffd369;
+  color: black;
+  font-weight: bold;
+}
+
+.send-btn:hover {
+  background: white;
+}
+
+/* Footer */
+.footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.3);
+}
+
+/* Video Background */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.video-background video {
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  opacity: 0.2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .left-box,
+  .right-box {
+    width: 90%;
+    float: none;
+    margin: 10px auto;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
